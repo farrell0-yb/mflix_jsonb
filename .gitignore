@@ -1,0 +1,8 @@
+properties.ini
+node_modules/
+.next/
+__pycache__/
+*.pyc
+*.class
+target/
+.env

@@ -1,0 +1,56 @@
+.selector {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0.2rem;
+  border: 1px solid rgba(184, 255, 211, 0.28);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.06);
+  min-height: 2.25rem;
+}
+
+.option {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 1.85rem;
+  padding: 0.25rem 0.55rem;
+  color: var(--mongodb-mint);
+  border-radius: var(--radius-sm);
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background var(--transition-base), color var(--transition-base);
+}
+
+.option:hover {
+  color: var(--mongodb-spring);
+  background: rgba(0, 237, 100, 0.1);
+}
+
+.option input {
+  width: 0.9rem;
+  height: 0.9rem;
+  margin: 0;
+  accent-color: var(--mongodb-spring);
+}
+
+.option span {
+  display: inline-block;
+}
+
+.selected {
+  color: var(--mongodb-white);
+  background: rgba(0, 237, 100, 0.18);
+}
+
+@media (max-width: 768px) {
+  .selector {
+    max-width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
